@@ -37,6 +37,13 @@ Research with Niccolò Soriano at Starting Finance Club PoliTo. These studies us
 | [Convertible bond modelling](https://github.com/SalvatoreMessina11/Stochastic-Models-for-Convertible-Bonds-of-MicroStrategy) | Undergraduate thesis work on Black–Scholes, Heston calibration, conversion optionality, and Monte Carlo methods. [Report](https://github.com/SalvatoreMessina11/Stochastic-Models-for-Convertible-Bonds-of-MicroStrategy/blob/main/TESI_PUBLIC.pdf). |
 | [Gold-options model research](https://github.com/SalvatoreMessina11/team8_clean) | Python implementation and ongoing out-of-sample research workflow for Black–Scholes, Heston, Bates, and Hawkes-type models. [Report](https://sfclubpolito.it/pdf-viewer.html?file=Pubblicazioni%2FAdvanced-Stochastic-Modeling-for-Gold-Options.pdf&id=2026-09-04-gold-options-stochastic-models-and-oos-tests&lang=it&title=Gold+Options%3A+Stochastic+Models+and+OOS+Tests). |
 
+#### Equity valuation
+
+| Research | Question and approach |
+| --- | --- |
+| Stochastic valuation of Barrick Mining (Barrick Gold) | Collaborative research combining stochastic DCF, commodity price modelling, production shock scenarios, and Monte Carlo simulation. [Report](https://sfclubpolito.it/pdf-viewer.html?file=Pubblicazioni%2F2026-11-27-stochastic-valuation-of-barrick-mining-corporation.pdf&id=2026-11-27-stochastic-valuation-of-barrick-mining-corporation&lang=it&title=Stochastic+Valuation+of+Barrick+Mining+Corporation). |
+| [Arm Holdings valuation](https://github.com/SalvatoreMessina11/ARM-valuation) | Compare intrinsic and relative valuation using DCF, peer multiples, and Monte Carlo revenue scenarios. [Report](https://sfclubpolito.it/pdf-viewer.html?file=Pubblicazioni%2FArm+Valuation.pdf&id=2025-06-01-arm-valuation&lang=it&title=Arm+Valuation). |
+
 ### Currently exploring
 
 Market microstructure, liquidity and robust out-of-sample validation. These projects document academic and extracurricular research, not live trading records.
